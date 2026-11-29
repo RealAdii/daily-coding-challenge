@@ -281,3 +281,4 @@ A GitHub Actions workflow runs daily to fetch the next unsolved problem and crea
 | 263 | [Problem 263](https://projecteuler.net/problem=263) | [solutions/problem_0263.py](solutions/problem_0263.py) | 2026-11-26 | Unsolved |
 | 264 | [Problem 264](https://projecteuler.net/problem=264) | [solutions/problem_0264.py](solutions/problem_0264.py) | 2026-11-27 | Unsolved |
 | 265 | [Problem 265](https://projecteuler.net/problem=265) | [solutions/problem_0265.py](solutions/problem_0265.py) | 2026-11-28 | Unsolved |
+| 266 | [Problem 266](https://projecteuler.net/problem=266) | [solutions/problem_0266.py](solutions/problem_0266.py) | 2026-11-29 | Unsolved |
